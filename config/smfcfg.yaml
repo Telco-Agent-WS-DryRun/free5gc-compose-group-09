@@ -85,8 +85,8 @@ configuration:
               - internet
       UPF2: # the name of the node (new slice)
         type: UPF # the type of the node (AN or UPF)
-        nodeID: 0.0.0.0 # the Node ID of this UPF (Private IP, resolved at runtime)
-        addr: 0.0.0.0 # the IP/FQDN of N4 interface on this UPF (PFCP)
+        nodeID: 172.31.1.195 # the Node ID of this UPF (Private IP of upf-new EC2)
+        addr: 172.31.1.195 # the IP/FQDN of N4 interface on this UPF (PFCP)
         sNssaiUpfInfos: # S-NSSAI information list for this UPF
           - sNssai: # S-NSSAI (Single Network Slice Selection Assistance Information)
               sst: 1 # Slice/Service Type (uinteger, range: 0~255)
